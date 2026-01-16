@@ -1,0 +1,45 @@
+:root{
+  --teal: #2ec1ac;
+  --teal_hover: #279e8c;
+}
+    * { 
+        font-family: 'Poppins', sans-serif; 
+    }
+    .h-font { 
+        font-family: 'Merienda', cursive;
+     }
+    input::-webkit-outer-spin-button, 
+    input::-webkit-inner-spin-button {
+      -webkit-appearance: none; margin: 0;
+    }
+
+    input[type=number] { 
+        -moz-appearance: textfield;
+     }
+    .custom-bg {
+          background-color: var(--teal);
+        border: 1px solid var(--teal);
+        }
+    .custom-bg:hover { 
+        background-color: var(--teal-hover);
+                border-color: var(--teal-hover);
+
+    }
+.h-line{
+      width: 150px;
+      margin: 0 auto;
+      height: 1.7px;
+    }
+    .testimonials-swiper {
+      width: 100%;
+      padding-top: 50px;
+      padding-bottom: 50px;
+    }
+    .testimonials-swiper .swiper-slide {
+      background: #fff;
+      border-radius: 15px;
+      padding: 20px;
+      max-width: 350px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+   
